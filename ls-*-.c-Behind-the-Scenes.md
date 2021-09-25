@@ -1,4 +1,3 @@
-# ls * .c Behind the Scenes
 ![ls command](https://miro.medium.com/max/1400/1*yrG8b0Zc79cs6_7PbJOt7g.jpeg)
 
 In this article, I’ll be explaining what goes on behind the scenes when you type ls * .c and hit enter in a Linux prompt. For those who like the bottom line up front, typing ls * .c essentially lists all files or directories in the current directory that end with .c. For those who don’t like spoilers and would rather like to read the steps involved, ignore the previous sentence and read on.
